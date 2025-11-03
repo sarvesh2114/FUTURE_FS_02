@@ -40,3 +40,35 @@
 .read-the-docs {
   color: #888;
 }
+
+/* Adaptive contrast button: background and text auto-invert against backdrop */
+.btn-auto-contrast {
+  background-color: #fff; /* base white that will invert on blend */
+  color: #000;
+  mix-blend-mode: difference; /* makes the button adapt to hero image */
+  border: none;
+}
+
+.btn-auto-contrast:hover {
+  filter: brightness(1.05);
+}
+
+/* Primary button style matching the "Shop Now" button */
+.btn-primary {
+  background: linear-gradient(135deg, #20d3f2 0%, #21d6c5 100%);
+  color: #0a2540;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 22px;
+  font-weight: 600;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}

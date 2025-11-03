@@ -48,13 +48,6 @@ const Hero = () => {
               Shop Now
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
             </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-2 border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 backdrop-blur-sm px-8 py-6 text-lg"
-            >
-              Explore Collections
-            </Button>
           </div>
           
           {/* Stats */}
