@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
-import { ShoppingCart, Search, Menu, User } from "lucide-react";
+import { Search, Menu, User } from "lucide-react";
 import { useState } from "react";
+import CartDrawer from "./CartDrawer";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -40,12 +41,7 @@ const Navbar = () => {
             <Button variant="ghost" size="icon" className="text-foreground hover:text-secondary">
               <User className="w-5 h-5" />
             </Button>
-            <Button variant="ghost" size="icon" className="text-foreground hover:text-secondary relative">
-              <ShoppingCart className="w-5 h-5" />
-              <span className="absolute -top-1 -right-1 bg-secondary text-xs w-5 h-5 rounded-full flex items-center justify-center font-semibold">
-                3
-              </span>
-            </Button>
+            <CartDrawer />
             <Button
               variant="ghost"
               size="icon"

@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Star, Heart } from "lucide-react";
+import { useCart } from "@/contexts/CartContext";
 import product1 from "@/assets/product-1.jpg";
 import product2 from "@/assets/product-2.jpg";
 import product3 from "@/assets/product-3.jpg";
@@ -36,6 +37,8 @@ const products = [
 ];
 
 const FeaturedProducts = () => {
+  const { addItem } = useCart();
+
   return (
     <section className="py-20 md:py-32 bg-background">
       <div className="container mx-auto px-4">
@@ -102,7 +105,17 @@ const FeaturedProducts = () => {
                   <span className="text-2xl font-bold text-secondary">
                     ${product.price}
                   </span>
-                  <Button className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                  <Button
+                    onClick={() =>
+                      addItem({
+                        id: product.id,
+                        name: product.name,
+                        price: product.price,
+                        image: product.image,
+                      })
+                    }
+                    className="bg-primary hover:bg-primary/90 text-primary-foreground"
+                  >
                     Add to Cart
                   </Button>
                 </div>
